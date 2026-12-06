@@ -15,7 +15,7 @@
     "express": "^5.2.1",
     "mariadb": "^3.5.5",
     "mysql": "^2.18.1",
-    "mysql2": "^3.24.6"
+    "mysql2": "^3.26.1"
   },
   "description": ""
 }
